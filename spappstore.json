@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "SPA Orbit Defense",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000E9",
+      "name": "Orbit Defense",
+      "version": "0.1.0",
+      "versionCode": 100,
+      "summary": "Offline Retro-Weltraumspiel mit Touch-Lenkung. Nur im Stand.",
+      "author": "SPA Orbit Lab",
+      "url": "packages/0x000000E9-0.1.0.zip",
+      "size": 51333,
+      "sha256": "943d692a9db1a420e385055b29595cd1a404e5455c66f7e0e584c1523478d1e2",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
